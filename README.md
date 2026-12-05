@@ -93,4 +93,4 @@ In the experimental contributions below, AF denotes *Acidithiobacillus ferrooxid
 Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views or policies of the National Science Foundation or the U.S. Government.
 
 ## License
-The authors license the original data, analysis and plotting scripts, figures, tables, and documentation in this deposit under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+To the extent possible under law, the authors have waived all copyright and related or neighboring rights to the original data, analysis and plotting scripts, figures, tables, and documentation in this deposit under the Creative Commons Zero v1.0 Universal Public Domain Dedication (CC0 1.0). Citation of the dataset and associated manuscript is requested, but not required.
